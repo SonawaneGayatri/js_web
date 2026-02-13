@@ -1,0 +1,17 @@
+div{
+    height: 100px;
+    width: 100px;
+    color: blue;
+    background-color: yellow;
+    border: 2px,solid black;
+
+}
+.dark{
+    background-color: black;
+    color: white;
+}
+
+.light{
+    background-color: white;
+    color: black;
+}

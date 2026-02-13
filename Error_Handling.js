@@ -1,0 +1,9 @@
+let a =5;
+let b= 10;
+console.log("a=",a);
+console.log("b =",b);
+console.log("a+b =",a+b);
+console.log("a*b =",a*b);
+console.log("a+b =",a+c); //error 
+console.log("a*b =",a*b); //because of error other code is also not display
+console.log("a*b =",a*b);
